@@ -4,7 +4,7 @@ A fusion of CSV and Markdown: typed tables with rowdocs for every row, saved vie
 
 CSV for the structure. Markdown for the substance. One file.
 
-Structable Documents are saved in an open document format, the Structable Format. This repository holds its specification. The current version is 2.0.0.
+Structable Documents are saved in an open document format, the Structable Format. This repository holds its versioned specifications. The current specification is 2.1.0; the 2.2 extension is a draft under review. Draft format support must be checked against the exact application or tool build before use.
 
 ## Inside a Structable Document
 
@@ -29,7 +29,11 @@ Project Tracker.structable/
 
 ## The specification
 
-[Structable file format specification](spec/2.0/structable-specification.md), version 2.0.0, defines each file, its rules and how values are stored.
+- [Format 2.1.0](spec/2.1/structable-specification.md): document time context, date semantics and the current 2.1 storage contract.
+- [Format 2.2 draft](spec/2.2/structable-specification.md): cross-document Link and explicitly configured Backlink columns, plus view visibility metadata under review. This is not an announcement that released builds support these features.
+- [Format 2.0.0](spec/2.0/structable-specification.md): preserved historical specification.
+
+A document containing Link or Backlink columns needs format 2.2. Readers that only support 2.1 must refuse it. Update every intended reader and writer before sharing upgraded documents; there is no automatic downgrade. See each specification's compatibility section for the complete read/write policy.
 
 ## License
 
