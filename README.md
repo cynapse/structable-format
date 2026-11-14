@@ -30,10 +30,12 @@ Project Tracker.structable/
 ## The specification
 
 - [Format 2.1.0](spec/2.1/structable-specification.md): document time context, date semantics and the current 2.1 storage contract.
-- [Format 2.2 draft](spec/2.2/structable-specification.md): cross-document Link and explicitly configured Backlink columns, plus view visibility metadata under review. This is not an announcement that released builds support these features.
+- [Format 2.2 draft](spec/2.2/structable-specification.md): cross-document Link and explicitly configured Backlink columns with document-identity binding, Link identity filters and table grouping, plus view visibility metadata under review. This is not an announcement that released builds support these features.
 - [Format 2.0.0](spec/2.0/structable-specification.md): preserved historical specification.
 
 A document containing Link or Backlink columns needs format 2.2. Readers that only support 2.1 must refuse it. Update every intended reader and writer before sharing upgraded documents; there is no automatic downgrade. See each specification's compatibility section for the complete read/write policy.
+
+The draft also revises runtime copy handling: ordinary byte copies preserve their logical document identity, relative paths locate related documents, and expected document IDs verify them. The historical 2.0/2.1 descriptions of automatic identity repair on open do not describe this draft runtime behavior. Missing expected IDs in earlier 2.2 drafts remain readable but unbound until explicitly configured. No automatic document search or multi-document template remapping is implied.
 
 ## License
 
