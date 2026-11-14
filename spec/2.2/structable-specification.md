@@ -1,6 +1,6 @@
-# Structable file format specification — 2.2 draft
+# Structable file format specification — 2.2.0
 
-**Draft, not a release announcement.** The Link/Backlink extension, document-identity binding, Link filtering/grouping and saved-view visibility metadata remain under review. This document does not imply support in released applications or tools. Verify the exact application or tool build before use.
+**Version 2.2.0.** This specification covers Link/Backlink columns, document-identity binding, Link filtering/grouping and saved-view visibility metadata. Verify the exact application or tool build before using these capabilities.
 
 
 A Structable Document is a fusion of CSV and Markdown: a typed table in `data.csv`, Markdown rowdocs for every row, each its own file under `Rowdocs/`, and saved views and metrics, in one folder that Finder shows as one file. This specification sets out the package's files, their rules and how values are stored.
@@ -454,5 +454,5 @@ Number styling is display-only. CSV storage remains plain decimal text even when
 
 ---
 
-- **Format version:** 2.2.0 (draft)
+- **Format version:** 2.2.0
 - **Date:** November 13, 2026
