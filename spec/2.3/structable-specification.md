@@ -505,4 +505,4 @@ Number styling is display-only. CSV storage remains plain decimal text even when
 ---
 
 - **Format version:** 2.3.0
-- **Date:** December 16, 2026
+- **Date:** December 23, 2026
