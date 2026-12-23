@@ -31,9 +31,9 @@ Project Tracker.structable/
 - [Format 2.1.0](spec/2.1/structable-specification.md): preserved historical specification covering document time context and date semantics.
 - [Format 2.0.0](spec/2.0/structable-specification.md): preserved historical specification.
 
-Every document saved in format 2.3 is stamped `2.3.0`, whatever it contains. Older versions of the Structable app and tools cannot open a 2.3 document and refuse it. Update every intended reader and writer before sharing documents saved in format 2.3; there is no automatic downgrade.
+Every document saved in format 2.3 is stamped `2.3.0`, whatever it contains. Older versions of the Structable app and tools cannot open a 2.3 document and refuse it. Older builds may report a 2.3 document as damaged or incomplete rather than as a newer format; the document itself is fine, and updating the app or tool fixes it. Update every intended reader and writer before sharing documents saved in format 2.3; there is no automatic downgrade.
 
-Metrics saved by earlier formats in the `Metrics/` folder are not carried over automatically. A 2.3 reader ignores those files, and the next save removes them. To keep earlier metrics, recreate them in a 2.3 version of the app or tool.
+Metrics saved by earlier formats in the `Metrics/` folder are not carried over automatically. A 2.3 reader ignores those files, and the next save that changes the document removes them. To keep earlier metrics, recreate them in a 2.3 version of the app or tool before that save.
 
 A document containing Link or Backlink columns needs format 2.2 or later. Readers that only support 2.1 must refuse it. See each specification's compatibility section for the complete read/write policy.
 
